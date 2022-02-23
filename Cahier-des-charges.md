@@ -26,4 +26,4 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Ajout d'effets spéciaux
 
 ## Maquette
-![Maquette](uploads/841b744b60b81a7df4baa2dfbd952ea1/Maquette.jpg)
+![Maquette](uploads/5b7b068e275990870b483763911508f0/Maquette.jpg)
