@@ -1,4 +1,4 @@
-# Groupe 2 : V.L.A.D.I.M.I.R
+# Groupe 2 : U.R.S.S.
 #### Membres du groupe
 - Alessio Comi
 - Nicolas Aubert
