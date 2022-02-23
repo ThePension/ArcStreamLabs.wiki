@@ -4,7 +4,7 @@ Dans le cadre de notre projet P2 SP, nous avons pour but de réaliser un logicie
 ![image_processing](uploads/e4ca4b2526239c1eaadd1a8ad725acae/image_processing.jpg)
 
 ## Principe de notre logiciel
-Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en temps réel et de visualiser le résulat en même temps. Nous pourrons notamment augmenter la saturation de l'image, changer les couleurs et appliquer divers filtres.
+Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en temps réel et de visualiser le résulat en même temps. Nous pourrons notamment augmenter la saturation de l'image, changer les couleurs et appliquer divers filtres. Notre logiciel s'adresse au créateur de contenu vidéo en direct, notamment les streameurs. 
 
 ## Moyen
 - **Framework** : Qt
