@@ -14,16 +14,16 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - **Librairie** : OpenCV
 
 ## Objectifs principaux
-- Traiter le flux d'une caméra en direct
+- Récupérer le flux d'une caméra en direct et l'afficher
 - Appliquer le filtre nuance de gris sur la vidéo et visualiser le résultat
 - Obtenir un décalage négligeable entre le flux d'entrée et celui traité
-- Appliquer différents filtres vidéo tel que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effet tel que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
+- Appliquer différents filtres vidéo tels que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effets tels que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
 
 ## Objectifs secondaires
 - Développer l'User Experience
 - Trouver un moyen d'avoir des ralentis 
-- Ajout d'image qui se déplace
-- Ajout d'effet spéciaux
+- Ajout d'images qui se déplacent
+- Ajout d'effets spéciaux
 
 ## Maquette
 ![Maquette](uploads/841b744b60b81a7df4baa2dfbd952ea1/Maquette.jpg)
