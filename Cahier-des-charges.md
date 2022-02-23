@@ -17,21 +17,10 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Traiter le flux d'une caméra en direct
 - Appliquer le filtre nuance de gris sur la vidéo et visualiser le résultat
 - Obtenir un décalage négligeable entre le flux d'entrée et celui traité
-- Appliquer autant d'e filtres d'effets que possible parmi ceux décrit sous filtre
+- Appliquer différents filtres vidéo tel que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effet tel que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
 
 ## Objectifs secondaires
 - Développer l'User Experience
 - Trouver un moyen d'avoir des ralentis 
 - Ajout d'image qui se déplace
 - Ajout d'effet spéciaux
-
-## Filtre 
-- Couleur
-- Saturation
-- Netteté 
-- Miroir
-- Déformation
-- Kaléidoscope
-- Stroboscope
-- Déduplication de soi même
-- Aura
