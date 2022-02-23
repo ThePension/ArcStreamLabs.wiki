@@ -24,3 +24,6 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Trouver un moyen d'avoir des ralentis 
 - Ajout d'image qui se déplace
 - Ajout d'effet spéciaux
+
+## Maquette
+![Maquette](uploads/87ddaeda8de18a2a461a92012d40ce9f/Maquette.jpg)
