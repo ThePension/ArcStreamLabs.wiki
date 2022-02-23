@@ -1,1 +1,1 @@
-![Maquette](uploads/693363b6e5c71ac499d45f19f5004e08/Maquette.jpg)
+![Maquette](uploads/f95510109addd6425ce5ac801d8ca624/Maquette.jpg)
