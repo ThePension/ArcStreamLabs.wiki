@@ -20,7 +20,7 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Appliquer différents filtres vidéo tels que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effets tels que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
 
 ## Objectifs secondaires
-- Développer l'User eXperience
+- Développer l'expérience utilisateur
 - Trouver un moyen d'avoir des ralentis 
 - Ajout d'images qui se déplacent
 - Ajout d'effets spéciaux
