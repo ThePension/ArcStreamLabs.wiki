@@ -7,7 +7,9 @@ Dans le cadre de notre projet P2 SP, nous avons pour but de réaliser un logicie
 Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en temps réel et de visualiser le résulat en même temps. Nous pourrons notamment augmenter la saturation de l'image, changer les couleurs et appliquer divers filtres.
 
 ## Moyen
-- **IDE et langage** : Qt Creator C++
+- **Framework** : Qt
+- **Langage** : C++
+- **IDE** : Qt Creator
 - **Cible** : Windows (exe)
 - **Librairie** : OpenCV
 
@@ -19,3 +21,4 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 
 ## Objectifs secondaires
 - Traiter le flux d'une caméra en direct
+- Développer l'UX
