@@ -1,4 +1,4 @@
-# Groupe 2 : U.R.S.S.
+# Groupe 2 : ArcStreamLabs
 #### Membres du groupe
 - Alessio Comi
 - Nicolas Aubert
