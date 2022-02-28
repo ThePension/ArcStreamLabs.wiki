@@ -21,8 +21,9 @@ gantt
     Récupération flux vidéo: after opencv, 1w
     Création UI: after opencv, 1w
     Application de filtre(s) : 4w
-    Ajout d'image(s) sur le flux : 2w
-    Prise d'instantanée : 10d
+    Ajout d'image(s) sur le flux : 1w
+    Prise d'instantanée : 1w
+    Ralentis : 10d
 
     section Rendu
     Rapport : 20-05-2022, 08-06-2022
