@@ -11,7 +11,7 @@
 
 ## Conception
 - [Maquettes](Maquettes)
-- Schéma et diagramme
+- [Schéma et diagramme]()
 
 ## Délivrables
 - [Slides](Slides)
