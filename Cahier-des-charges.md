@@ -18,6 +18,8 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Appliquer le filtre nuance de gris sur la vidéo et visualiser le résultat
 - Obtenir un décalage négligeable entre le flux d'entrée et celui traité
 - Appliquer différents filtres vidéo tels que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effets tels que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
+- Pouvoir charger des images et les faires interagir sur la vidéo (déplacement de l'image en question, flocking simulation, autre)
+- Pouvoir effectuer des instantanées de la vidéo et les exporter en Jpeg
 
 ## Objectifs secondaires
 - Développer l'expérience utilisateur
