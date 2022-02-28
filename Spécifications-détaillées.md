@@ -1,5 +1,5 @@
 ## Objectifs principaux
-Notre projet s'articule en quatre points.
+Notre projet s'articule en quatre points.<br/>
 Premièrement nous souhaitons récupérer le flux d'une webcam et de l'afficher tel quel.
 Deuxièmement nous souhaitons appliquer des filtres sur notre flux. Quelques exemple de ceux-ci :
 - modification des couleurs
