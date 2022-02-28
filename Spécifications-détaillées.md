@@ -4,14 +4,13 @@ Premièrement nous souhaitons récupérer le flux d'une webcam et de l'afficher 
 Deuxièmement nous souhaitons appliquer des filtres sur notre flux. Quelques exemple de ceux-ci :
 - modification des couleurs
 - changement de la saturation
-- changement de la netteté 
-Ceux-ci seront représenter par divers sliders qui pourront être modifié selon les besoins de l'utilisateur.
-De plus, une fonction undo/redo sera présente pour revenir aux précédents réglages dans la modification des filtres
-Nous souhaitons également créer des effets tels que :
+- changement de la netteté <br/>
+L'interface permettant d'influer sur les filtres sera représenter par divers sliders qui pourront être modifié selon les besoins de l'utilisateur. De plus, une fonction undo/redo sera présente pour revenir aux précédents réglages dans la modification des filtres.
+En plus des filtres nous avons pour but de créer des effets tels que :<br/>
 - des déformations de l'image (slit-scanning, miroir)
 - un stroboscope
 - un kaléidoscope
-- une aura
+- une aura <br/>
 Troisièmement nous voulons visualiser le résultat avec un délai aussi faible que possible.
 Quatrièmement nous souhaitons offrir la possibilité à l'utilisateur de pouvoir ajouter des images ou des gifs de son choix et de les diffuser mais également de pouvoir prendre des instantanées de son live et de les exporter. 
 
