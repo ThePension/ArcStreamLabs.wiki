@@ -22,5 +22,5 @@
 - [Manuel développeur](Manuel développeur)
 
 <p align="center">
-  <img src="uploads/8203950df96603895c9565523b6b69ba/image.png">
+  <img src="uploads/685771eac0ec1cab2e01c13c133373cf/logo_he_arc_ing.png">
 </p>
