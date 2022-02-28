@@ -15,17 +15,16 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 
 ## Objectifs principaux
 - Récupérer le flux d'une caméra en direct et l'afficher
-- Appliquer le filtre nuance de gris sur la vidéo et visualiser le résultat
-- Obtenir un décalage négligeable entre le flux d'entrée et celui traité
-- Appliquer différents filtres vidéo tels que la modification des couleurs, de la saturation, de la netteté mais aussi la création d'effets tels que des déformations, un stroboscope, un kaléidoscope, un miroir, une aura et autre.
-- Pouvoir charger des images et les faires interagir sur la vidéo (déplacement de l'image en question, flocking simulation, autre)
-- Pouvoir effectuer des instantanées de la vidéo et les exporter en Jpeg
+- Appliquer différents filtres vidéo avec une fonctionnalité undo/redo
+- Pouvoir importer des images à faire interagir dans la vidéo ainsi effectuer des instantanées de celle-ci et les exporter en Jpeg
 
 ## Objectifs secondaires
 - Développer l'expérience utilisateur
-- Trouver un moyen d'avoir des ralentis 
-- Ajout d'images qui se déplacent
 - Ajout d'effets spéciaux
+- Trouver un moyen d'avoir des ralentis 
+
+## Objectif tertiaire
+- travailler le son
 
 ## Maquette
 ![Maquette](uploads/5b7b068e275990870b483763911508f0/Maquette.jpg)
