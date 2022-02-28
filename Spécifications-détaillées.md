@@ -5,6 +5,7 @@ Deuxièmement nous souhaitons appliquer des filtres sur notre flux. Quelques exe
 - modification des couleurs
 - changement de la saturation
 - changement de la netteté <br/>
+
 L'interface permettant d'influer sur les filtres sera représenter par divers sliders qui pourront être modifié selon les besoins de l'utilisateur. De plus, une fonction undo/redo sera présente pour revenir aux précédents réglages dans la modification des filtres.
 En plus des filtres nous avons pour but de créer des effets tels que :<br/>
 - des déformations de l'image (slit-scanning, miroir)
