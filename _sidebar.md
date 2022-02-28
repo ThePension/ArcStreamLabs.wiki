@@ -16,6 +16,7 @@
 - [Slides](Slides)
 - [Vidéo de démonstration](D%C3%A9monstration)
 - [Exécutable final](Ex%C3%A9cutable%20final)
+- [Installeur](Installeur)
 - [Rapport PDF](Rapport%20PDF)
 - [Manuel utilisateur](Manuel%20utilisateur)
 - [Manuel développeur](Manuel%20d%C3%A9veloppeur)
