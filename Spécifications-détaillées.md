@@ -6,7 +6,7 @@ Deuxièmement, nous voulons appliquer des filtres sur notre flux. Quelques exemp
 - changement de la saturation
 - changement de la netteté <br/>
 
-L'interface permettant d'influer sur les filtres sera représentée par divers sliders qui pourront être modifiés selon les besoins de l'utilisateur. De plus, une fonction undo/redo sera présente pour revenir aux précédents réglages dans la modification des filtres.
+L'interface permettant d'influer sur les filtres sera représentée par divers sliders qui pourront être modifiés selon les besoins de l'utilisateur. ArcStreamLab fournira un ensemble de préréglage standard, qui pourront eux-aussi être modifié. De plus, ceux-ci pourront être sauvegardé, soit comme nouveau préréglage soit à la place d'un existant. Une fonctionnalité undo/redo sera implémenté pour facilité la création de ces nouveaux réglages.<br/>
 En plus des filtres, nous avons pour but de créer des effets tels que :<br/>
 - des déformations de l'image (slit-scanning, miroir)
 - un stroboscope
