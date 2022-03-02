@@ -9,6 +9,10 @@
 ## Conception
 
 - [Maquettes](Maquettes)
+- [Flow graph](Flow_graph)
+- [Diagramme des cas d'utilisation](useCase)
+- [Diagramme de séquence](sequenceDiagram)
+- [Diagramme de classe UML](classDiagram)
 - [Schémas et diagrammes](Sch%C3%A9mas%20et%20diagrammes)
 
 ## Délivrables
