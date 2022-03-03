@@ -16,7 +16,7 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 ## Objectifs principaux
 - Récupérer le flux d'une caméra en direct et l'afficher
 - Appliquer différents filtres vidéo avec une fonctionnalité undo/redo
-- Pouvoir importer des images à faire interagir dans la vidéo ainsi effectuer des instantanées de celle-ci et les exporter en Jpeg
+- Pouvoir importer des images qui interagissent avec la vidéo ainsi que d'effectuer des instantanés de celle-ci et les exporter en Jpeg
 
 ## Objectifs secondaires
 - Développer l'expérience utilisateur
@@ -24,7 +24,7 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Trouver un moyen d'avoir des ralentis 
 
 ## Objectif tertiaire
-- travailler le son
+- Travailler le son
 
 ## Maquette
 ![Maquette](uploads/5b7b068e275990870b483763911508f0/Maquette.jpg)
