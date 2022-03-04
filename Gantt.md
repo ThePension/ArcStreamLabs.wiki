@@ -18,6 +18,7 @@ gantt
 
     section Implémentation
     Familiarisation avec OpenCV (config, tests) : opencv, after finConception, 1w
+    Google Tests + CI/CD : after opencv, 8w
     Récupération flux vidéo: after opencv, 1w
     Création UI: after opencv, 1w
     Application de filtre(s) : 4w
