@@ -1,5 +1,5 @@
 ## undo/redo
 
-![undo_redo](uploads/6a95a0dfbba9355a5b88d801c8d8c1d8/undo_redo.png)
+![undo_redo](uploads/97c152a77de56fd525cc656e09af4aff/undo_redo.png)
 
 ## Autre
