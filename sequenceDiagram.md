@@ -1,3 +1,3 @@
 ## Threads
 
-![Threads_sequence](uploads/cadb3b645a280c4e6d367151c28220ea/Threads_sequence.png)
+![Threads_sequence](uploads/64d92e34d7eb88a73451fad4142cd92a/Threads_sequence.png)
