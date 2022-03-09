@@ -5,11 +5,11 @@
 - [Cahier des charges](Cahier%20des%20charges)
 - [Spécifications détaillées](Sp%C3%A9cifications%20d%C3%A9taill%C3%A9es)
 - [Planning Gantt](Gantt)
+- [Diagramme des cas d'utilisation](useCase)
 
 ## Conception
 
 - [Maquettes](Maquettes)
-- [Diagramme des cas d'utilisation](useCase)
 - [Diagramme de séquence](sequenceDiagram)
 - [Diagramme de classe UML](classDiagram)
 
