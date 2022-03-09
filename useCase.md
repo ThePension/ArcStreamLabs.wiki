@@ -1,3 +1,1 @@
-![Diagramme de cas d'utilisation](uploads/9600f928c26276bbdeace244cc82e17d/useCase.png)
-
-Fichier .uxf : [useCase.uxf](uploads/fde87ad533087ee6f536462494ca79d6/useCase.uxf)
+![Diagramme des cas d'utilisation](uploads/fa78344c8b986d01752e8a5b82244839/useCase.png)
