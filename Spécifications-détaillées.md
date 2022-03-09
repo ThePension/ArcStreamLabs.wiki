@@ -2,17 +2,20 @@
 
 <div align="justify">
 
-Le premier points sera de récupérer un flux vidéo capturer en directe, webcam, appareil photo, caméra et de l'afficher tel quel. <br/>
-Ensuite nous souhaitons offrir à l'utilisateur la possibilité de modifié le rendu de son image en temps réel et ce au moyens de différents panels de réglages, identifié par thème, "Colorimétrie", "Filtre", "Effets spéciaux", "Animation". Les deux premières catégories seront composé de slider, de spinbox et de bouton comme illustré dans la maquette <i>de gauche</i>. Tous les réglages pourront être réaliser et appliquer simultanément. <br>
-Les deux catégories suivantes quand à elle seront représenté comme dans le maquette <i>de droite</i>. L'utilisateur ne pourra utiliser qu'un seul effet spécial à la fois mais pourra cumuler autant d'animation qu'il le souhaite. <br>
+Le premier point sera de récupérer un flux vidéo capturé en direct (webcam, appareil photo ou caméra) et de l'afficher tel quel.
+
+Un autre objectif sera de permettre à l'utilisateur de prendre des instantanés du rendu vidéo et de l'enregistrer au format PNG.
+
+De plus, nous souhaitons offrir à l'utilisateur la possibilité de modifier le rendu vidéo en temps réel et ce par le biais de différents panels de réglages identifiés par les thèmes suivants : **Colorimétrie**, **Filtre**, **Effets spéciaux** et **Animation**. Les deux premières catégories seront composées de slider, de spinbox et de boutons comme illustré dans la maquette <i>de gauche</i>. Tous les réglages pourront être réalisés et appliqués simultanément. <br>
+Les deux catégories suivantes quand à elles seront représentées comme dans le maquette <i>de droite</i>. L'utilisateur ne pourra utiliser qu'un seul effet spécial à la fois mais pourra cumuler autant d'animations qu'il le souhaite. <br>
 <p align="center">
   <img src="uploads/66e4d0b2320e9cb8cc95486a3249ccf1/P2_Maquette_Parametres.jpg" width="400">
   <img src="uploads/a40dfad3e9fcd99d6692aa63ae0b5143/P2_Maquette_Animations.jpg" width="400"> 
 </p>
 </div>
 
-#### Colorimétrie
-La colorimétrie permettra de retravaillé le rendu visuel de l'image à proprement parler. Celle-ci comprendra :
+### Colorimétrie
+La colorimétrie permettra de retravailler le rendu visuel de l'image à proprement parler. Celle-ci comprendra :
 ##### Principaux
 - balance des couleurs
 - exposition
@@ -27,8 +30,8 @@ La colorimétrie permettra de retravaillé le rendu visuel de l'image à proprem
 - travail par courbe
 - travail par niveau
 
-#### Filtre
-Les filtres permettrons d'appliquer une liste d'effets en complément des réglages colorimétriques.
+### Filtres
+Les filtres permettront d'appliquer une liste d'effets en complément des réglages colorimétriques.
 ##### Principaux
 - bruit
 - désentrelacer
@@ -45,7 +48,7 @@ Les filtres permettrons d'appliquer une liste d'effets en complément des régla
 - artistique (supernova, dessin crayon, bande dessiner, ruissèlement, stroboscope, rainbow)
 - rendu fractale
 
-#### Effets spéciaux
+### Effets spéciaux
 Les effets spéciaux viendront donner un corps à la modification de la vidéo en transformant significativement cette dernière.
 ##### Principaux
 - endless
@@ -54,8 +57,8 @@ Les effets spéciaux viendront donner un corps à la modification de la vidéo e
 ##### Optionnel
 - face swap
 
-#### Animation
-Les animations seront des aditions d'éléments externe à la vidéo. Il y en aura principalement deux types. Le premier sera de faire bouger une ou plusieurs icone de 40x40 pixel en suivant des patterns défini ou aléatoire. 
+### Animation
+Les animations seront des additions d'éléments externes à la vidéo. Il y en aura principalement deux types. Le premier sera de faire bouger une ou plusieurs icônes de 40x40 pixel en suivant des patterns définis ou aléatoires. 
 ##### Principaux 
 - arabesque  
 - bouncing 
@@ -73,7 +76,7 @@ Le deuxième sera l'utilisation de gif laissé au choix de l'utilisateur.
 - traversant
 
 ## Objectifs secondaires
-Au travers de ce projet, nous souhaitons devenir plus intimes avec le concept d'expérience utilisateur.<br/>
+Au travers de ce projet, nous souhaitons devenir plus intime avec le concept d'expérience utilisateur.<br/>
 Dans un tout autre registre, nous voulons nous confronter à la problématique des ralentis, l'idée est de réussir à avoir un ralenti sans pour autant augmenter le délai capture/diffusion.<br/>
 Finalement, nous souhaitons explorer notre créativité au travers d'ajout de filtres et d'effets spéciaux.
 
