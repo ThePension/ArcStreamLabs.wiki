@@ -17,7 +17,7 @@ gantt
     Diagramme de classe : finConception, after finAnalyse, 15-03-2022
 
     section Implémentation
-    Familiarisation avec OpenCV (config, tests) - A, N, T : opencv, after finConception, 1w
+    Familiarisation avec OpenCV (config, tests) - N : opencv, after finConception, 1w
     Configuration CI/CD + Google Tests (Unit Tests) - T: after finConception, 1w
     Récupération flux vidéo - N: flux, after opencv, 1w
     Création UI - A: after opencv, 1w
