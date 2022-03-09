@@ -14,14 +14,15 @@ Les deux catégories suivantes quand à elle seront représenté comme dans le m
 #### Colorimétrie
 La colorimétrie permettra de retravaillé le rendu visuel de l'image à proprement parler. Celle-ci comprendra :
 ##### Principaux
-- la balance des couleurs
-- la température des couleurs
-- la teinte chromatique
-- la teinte de saturation
-- la saturation
-- l'exposition
-- la gestion des tons (sombre/clair)
-- la luminosité ainsi que le contraste
+- balance des couleurs
+- exposition
+- gestion des tons (sombre/clair)
+- luminosité ainsi que le contraste
+- saturation
+- température des couleurs
+- teinte chromatique
+- teinte de saturation
+
 ##### Optionnel
 - travail par courbe
 - travail par niveau
@@ -29,18 +30,17 @@ La colorimétrie permettra de retravaillé le rendu visuel de l'image à proprem
 #### Filtre
 Les filtres permettrons d'appliquer une liste d'effets en complément des réglages colorimétriques.
 ##### Principaux
+- bruit
+- désentrelacer
+- fish eye
 - flou gaussien
 - flou lenticulaire
 - flou cinétique
-- lisser
-- désentrelacer
-- relief
 - kaléidoscope 
-- mozaïque
-- fish eye
+- lisser
+- mosaïque
+- relief
 - zoom
-- bruit
-
 ##### Optionnel
 - artistique (supernova, dessin crayon, bande dessiner, ruissèlement, stroboscope, rainbow)
 - rendu fractale
@@ -48,27 +48,28 @@ Les filtres permettrons d'appliquer une liste d'effets en complément des régla
 #### Effets spéciaux
 Les effets spéciaux viendront donner un corps à la modification de la vidéo en transformant significativement cette dernière.
 ##### Principaux
+- endless
 - miroir
 - slit scan
-- endless
 ##### Optionnel
 - face swap
 
 #### Animation
 Les animations seront des aditions d'éléments externe à la vidéo. Il y en aura principalement deux types. Le premier sera de faire bouger une ou plusieurs icone de 40x40 pixel en suivant des patterns défini ou aléatoire. 
-##### Principaux  
+##### Principaux 
+- arabesque  
 - bouncing 
-- spiral
-- rectiligne
 - flocking simulation
-- arabesque 
+- rectiligne
+- spiral
+
 ##### Optionnel
 - faire défiler du texte
 
 Le deuxième sera l'utilisation de gif laissé au choix de l'utilisateur.
-##### Principaux  
+##### Principaux 
+- entré de champs (point d'entré défini par l'utilisateur) 
 - fondu
-- entré de champs (point d'entré défini par l'utilisateur)
 - traversant
 
 ## Objectifs secondaires
