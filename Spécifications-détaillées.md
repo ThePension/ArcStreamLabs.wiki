@@ -6,8 +6,8 @@ Le premier point sera de récupérer un flux vidéo capturé en direct (webcam, 
 
 Un autre objectif sera de permettre à l'utilisateur de prendre des instantanés du rendu vidéo et de l'enregistrer au format PNG.
 
-De plus, nous souhaitons offrir à l'utilisateur la possibilité de modifier le rendu vidéo en temps réel et ce par le biais de différents panels de réglages identifiés par les thèmes suivants : **Colorimétrie**, **Filtre**, **Effets spéciaux** et **Animation**. Les deux premières catégories seront composées de slider, de spinbox et de boutons comme illustré dans la maquette <i>de gauche</i>. Tous les réglages pourront être réalisés et appliqués simultanément. <br>
-Les deux catégories suivantes quand à elles seront représentées comme dans le maquette <i>de droite</i>. L'utilisateur ne pourra utiliser qu'un seul effet spécial à la fois mais pourra cumuler autant d'animations qu'il le souhaite. <br>
+De plus, nous souhaitons offrir à l'utilisateur la possibilité de modifier le rendu vidéo en temps réel et ce par le biais de différents panels de réglages identifiés par les thèmes suivants : **Colorimétrie**, **Filtre**, **Effets spéciaux** et **Animation**. Les deux premières catégories seront composées de slider, de spinbox et de boutons, comme illustré dans la maquette <i>de gauche</i>. Tous les réglages pourront être réalisés et appliqués simultanément. <br>
+Les deux catégories suivantes, quant à elles, seront représentées comme dans la maquette <i>de droite</i>. L'utilisateur ne pourra utiliser qu'un seul effet spécial à la fois mais pourra cumuler autant d'animations qu'il le souhaite. <br>
 <p align="center">
   <img src="uploads/66e4d0b2320e9cb8cc95486a3249ccf1/P2_Maquette_Parametres.jpg" width="400">
   <img src="uploads/a40dfad3e9fcd99d6692aa63ae0b5143/P2_Maquette_Animations.jpg" width="400"> 
@@ -15,7 +15,7 @@ Les deux catégories suivantes quand à elles seront représentées comme dans l
 </div>
 
 ### Colorimétrie
-La colorimétrie permettra de retravailler le rendu visuel de l'image à proprement parler. Celle-ci comprendra :
+La colorimétrie permettra de retravailler le rendu visuel de l'image à proprement parlée. Celle-ci comprendra :
 ##### Principaux
 - balance des couleurs
 - exposition
@@ -26,7 +26,7 @@ La colorimétrie permettra de retravailler le rendu visuel de l'image à proprem
 - teinte chromatique
 - teinte de saturation
 
-##### Optionnel
+##### Optionnels
 - travail par courbe
 - travail par niveau
 
@@ -44,9 +44,9 @@ Les filtres permettront d'appliquer une liste d'effets en complément des régla
 - mosaïque
 - relief
 - zoom
-##### Optionnel
+##### Optionnels
 - artistique (supernova, dessin crayon, bande dessiner, ruissèlement, stroboscope, rainbow)
-- rendu fractale
+- rendu fractal
 
 ### Effets spéciaux
 Les effets spéciaux viendront donner un corps à la modification de la vidéo en transformant significativement cette dernière.
@@ -54,11 +54,11 @@ Les effets spéciaux viendront donner un corps à la modification de la vidéo e
 - endless
 - miroir
 - slit scan
-##### Optionnel
+##### Optionnels
 - face swap
 
 ### Animation
-Les animations seront des additions d'éléments externes à la vidéo. Il y en aura principalement deux types. Le premier sera de faire bouger une ou plusieurs icônes de 40x40 pixel en suivant des patterns définis ou aléatoires. 
+Les animations seront des additions d'éléments externes à la vidéo. Il y en aura principalement deux types. Le premier sera de faire bouger une ou plusieurs icônes de 40x40 pixels en suivant des patterns définis ou aléatoires. 
 ##### Principaux 
 - arabesque  
 - bouncing 
@@ -66,12 +66,12 @@ Les animations seront des additions d'éléments externes à la vidéo. Il y en 
 - rectiligne
 - spiral
 
-##### Optionnel
+##### Optionnels
 - faire défiler du texte
 
-Le deuxième sera l'utilisation de gif laissé au choix de l'utilisateur.
+Le deuxième sera l'utilisation de gifs laissés au choix de l'utilisateur.
 ##### Principaux 
-- entré de champs (point d'entré défini par l'utilisateur) 
+- entrée de champs (point d'entrée défini par l'utilisateur) 
 - fondu
 - traversant
 
