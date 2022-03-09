@@ -6,9 +6,9 @@ gantt
     title Projet P2 SP - ArcStreamLabs
     dateFormat  DD-MM-YYYY
     section Analyse
-    Suivi du projet (GitLab, planification)  :21-02-2022, 14-06-2022
-    Spécifications détaillées : 21-02-2022, 2w
-    Diagramme de Gantt : 21-02-2022, 2w
+    Suivi du projet (GitLab, planification) :21-02-2022, 14-06-2022
+    Spécifications détaillées: 21-02-2022, 2w
+    Diagramme de Gantt: 21-02-2022, 2w
     Maquettes :finAnalyse, 21-02-2022, 2w
 
     section Conception
@@ -17,23 +17,35 @@ gantt
     Diagramme de classe : finConception, after finAnalyse, 15-03-2022
 
     section Implémentation
-    Familiarisation avec OpenCV (config, tests) : opencv, after finConception, 1w
-    Google Tests + CI/CD : after opencv, 8w
-    Récupération flux vidéo: after opencv, 1w
-    Création UI: after opencv, 1w
-    Application de filtre(s) : 4w
-    Ajout d'image(s) sur le flux : 1w
-    Prise d'instantanée : 1w
-    Ralentis : 10d
+    Familiarisation avec OpenCV (config, tests) - A, N, T : opencv, after finConception, 1w
+    Configuration CI/CD + Google Tests (Unit Tests) - T: after finConception, 1w
+    Récupération flux vidéo - N: flux, after opencv, 1w
+    Création UI - A: after opencv, 1w
+    Colorimétrie - A : colorimetrie, after flux, 2w
+    Filtres (flou, distorsion, bruit, etc) - N: after flux, 2w
+    Effets spéciaux - T: after colorimetrie, 2w
+    Animation(s) - N: animations, after colorimetrie, 2w
+    Ajout d'image(s) sur le flux - T: after animations, 1w
+    Prise d'instantanée - N : 1w
+    Ralentis - A: 10d
 
     section Rendu
     Rapport : 20-05-2022, 08-06-2022
-    Release exécutable : 27-05-2022, 01-06-2022
-    Installeur : 27-05-2022, 01-06-2022
-    Vidéo démo : 01-06-2022, 08-06-2022
+    Release exécutable - N: 27-05-2022, 01-06-2022
+    Installeur - T : 27-05-2022, 01-06-2022
+    Vidéo démo - A : 01-06-2022, 08-06-2022
 
     section Présentation
     Préparation présentation: 08-06-2022, 15-06-2022
     Présentation: 15-06-2022, 1d
             
 ```
+
+Les caractères **A**, **N** et **T**, qui sont les premières lettres de nos prénoms, représentent le superviseur de la tâche.
+- **A** : **A**lessio Comi
+- **N** : **N**icolas Aubert
+- **T** : **T**héo Vuilliomenet
+
+Les tests unitaires ne sont pas représentés sur ce diagramme, mais seront réalisés avant l'implémentation de chaque fonctionnalité. Il en va de même pour la documentation, elle sera mise à jour à la fin de chaque tâche.<br>
+En ce qui concerne la rédaction du rapport, une première version sera réalisée au fur et à mesure de l'avancée du projet. 
+ 
