@@ -27,4 +27,4 @@ Notre logiciel permettra de lire un flux vidéo en entrée, de le traiter en tem
 - Travailler le son
 
 ## Maquette
-![Maquette](uploads/5b7b068e275990870b483763911508f0/Maquette.jpg)
+![P2_Maquette_ArcStreamLabs](uploads/a7618dc6c5900bd303e21eec47317312/P2_Maquette_ArcStreamLabs.jpg)
