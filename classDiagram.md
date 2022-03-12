@@ -1,3 +1,8 @@
+## diagramme de classe général
+
+Le diagramme de classe général qui comprend tous les QWidget n'est pas représenté ici car il n'apporte pas d'informations utiles pour le développement futur de notre application.<br>
+En effet, la conception générale ne représente pas une grande difficulté à l'aide du framework Qt.
+
 ## undo/redo
 
 ![undo_redo](uploads/97c152a77de56fd525cc656e09af4aff/undo_redo.png)
