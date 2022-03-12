@@ -23,6 +23,5 @@
 - [Manuel utilisateur](Manuel utilisateur)
 - [Manuel développeur](Manuel développeur)
 
-<p align="center">
-  <img src="uploads/685771eac0ec1cab2e01c13c133373cf/logo_he_arc_ing.png">
-</p>
+<br>
+<img src="uploads/685771eac0ec1cab2e01c13c133373cf/logo_he_arc_ing.png" alt="logo he-arc" width="400">
