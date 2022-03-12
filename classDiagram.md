@@ -12,4 +12,4 @@ Nous nous sommes inspirés de l'exemple suivant : [lien vers l'exemple](https://
 
 ## buffer circulaire
 
-![CircularBuffer_UML](uploads/8ad57a50530b3c91d8f62270c48cb385/CircularBuffer_UML.png)
+![CircularBuffer_UML](uploads/4c69b8a67ef17475b2b165f493e72712/CircularBuffer_UML.png)
