@@ -1,3 +1,4 @@
+# Planification initiale (voire planification suivie plus bas)
 ```mermaid
 %%{init: { "theme": "neutral" }}%%
 gantt
@@ -48,4 +49,26 @@ Les caractères **A**, **N** et **T**, qui sont les premières lettres de nos pr
 
 Les tests unitaires ne sont pas représentés sur ce diagramme, mais seront réalisés avant l'implémentation de chaque fonctionnalité. Il en va de même pour la documentation, elle sera mise à jour à la fin de chaque tâche.<br>
 En ce qui concerne la rédaction du rapport, une première version sera réalisée au fur et à mesure de l'avancée du projet. 
+
+# Planification suivie
+
+```mermaid
+%%{init: { "theme": "neutral" }}%%
+gantt
+
+    todayMarker off
+    title Projet P2 SP - ArcStreamLabs
+    dateFormat  DD-MM-YYYY
+    section Analyse
+    Suivi du projet (GitLab, planification) :21-02-2022, 14-06-2022
+    Spécifications détaillées: 21-02-2022, 2w
+    Diagramme de Gantt: 21-02-2022, 2w
+    Maquettes :finAnalyse, 21-02-2022, 2w
+
+    section Conception
+    Schémas : after finAnalyse, 15-03-2022
+    Use case : after finAnalyse, 15-03-2022
+    Diagramme de classe : finConception, after finAnalyse, 15-03-2022
+            
+```
  
