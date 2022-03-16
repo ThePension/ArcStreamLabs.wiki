@@ -3,7 +3,7 @@
 %%{init: { "theme": "neutral" }}%%
 gantt
 
-    todayMarker off
+    todayMarker on
     title Projet P2 SP - ArcStreamLabs
     dateFormat  DD-MM-YYYY
     section Analyse
