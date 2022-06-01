@@ -1,4 +1,4 @@
-# Planification initiale (voire planification suivie plus bas)
+# Planification initiale (voir planification suivie plus bas)
 ```mermaid
 %%{init: { "theme": "neutral" }}%%
 gantt
