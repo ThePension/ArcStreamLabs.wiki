@@ -76,7 +76,7 @@ gantt
     CMake - N: cmake, after finConception, 4w 
     CI/CD - T: cicd, 22-03-2022, 4w
     Récupération flux vidéo - A: flux, 22-03-2022, 1w
-    Unit Tests - N: 29-03-2022, 2w
+    Unit Tests (config) - N: 29-03-2022, 2w
     Buffer circulaire - A: after opencv, 1w
     Création UI - A: 22-03-2022, 3w
     Colorimétrie - A : colorimetrie, 05-04-2022, 2w
