@@ -59,6 +59,7 @@ gantt
     todayMarker off
     title Projet P2 SP - ArcStreamLabs
     dateFormat  DD-MM-YYYY
+
     section Analyse
     Suivi du projet (GitLab, planification) :21-02-2022, 14-06-2022
     Spécifications détaillées: 21-02-2022, 2w
@@ -69,6 +70,34 @@ gantt
     Schémas : after finAnalyse, 15-03-2022
     Use case : after finAnalyse, 15-03-2022
     Diagramme de classe : finConception, after finAnalyse, 15-03-2022
+
+    section Implémentation
+    OpenCV (install, config, tests) - T : opencv, after finConception, 3w
+    CMake - N: cmake, after finConception, 4w 
+    CI/CD - T: cicd, 22-03-2022, 4w
+    Récupération flux vidéo - A: flux, 22-03-2022, 1w
+    Unit Tests - N: 29-03-2022, 2w
+    Buffer circulaire - A: after opencv, 1w
+    Création UI - A: 22-03-2022, 3w
+    Colorimétrie - A : colorimetrie, 05-04-2022, 2w
+    Paramètres - N: params, 05-04-2022, 1w
+    Prise d'instantanée - N : snapshot, after params, 1w
+    Filtres (Sobel, Stylization, Exposure) - N: filtres, after params, 2w
+    Effets spéciaux (mirror, blur) - T: mirrorblur, after filtres, 1w
+    Undo / Redo - T: after snapshot, 2w
+    Effets spéciaux (facial detection & blur) - T: facialblur, after mirrorblur, 1w
+    Animation (moustache) - N: moustache, after mirrorblur, 1w
+    Animation (bouncing text) - T: text, after moustache, 1w
+    Design UI - A: after mirrorblur, 3w
+
+    section Rendu
+    Rapport : after text, 08-06-2022
+    Release & Tests - N: release, after text, 01-06-2022
+    Vidéo démo - A : after release, 08-06-2022
+
+    section Présentation
+    Préparation présentation: 08-06-2022, 15-06-2022
+    Présentation: 15-06-2022, 1d
             
 ```
  
