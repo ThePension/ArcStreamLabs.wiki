@@ -6,7 +6,7 @@ Une fois le programme lancé, vous arriverez sur une page semblable à celle qui
 ![image](uploads/4a3ca845d28fa423461d4e539cf5cbfd/image.png) Pour prendre un instantané du flux de sortie<br>
 
 ![image](uploads/edaf8777a031628393450c231ccbfcc8/image.png)
- 
+
 Les boutons « Colorimetry », « Filter », « Special effect » ainsi que « Animation » vous ouvrirons les panneaux ci-dessous. Ceux-ci vous permettront d’accéder aux différentes options vous permettant ainsi de modifier votre image, à proprement parler. À noter que l’encadré en rouge dans la fenêtre « Colorimetry » vous propose deux choix.
  
 ![image](uploads/06712f624531d822979c3086b9248b2b/image.png)
