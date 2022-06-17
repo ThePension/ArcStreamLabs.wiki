@@ -1,3 +1,4 @@
+```
 cmake_minimum_required(VERSION 3.5)
 
 project(ArcStreamLabs VERSION 0.1 LANGUAGES CXX)
@@ -7,6 +8,7 @@ find_package(OpenCV REQUIRED)
 add_subdirectory("lib/LibCircularBuffer")
 
 set(CMAKE_INCLUDE_CURRENT_DIR ON)
+
 
 set(CMAKE_AUTOUIC ON)
 set(CMAKE_AUTOMOC ON)
