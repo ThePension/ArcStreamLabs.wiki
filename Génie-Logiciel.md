@@ -1,4 +1,4 @@
-Sur cette page sont référencé les différents objectifs du cour de génie logiciel.
+Sur cette page sont référencés les différents objectifs du cours de génie logiciel.
 
 # Git rebase workflow
 [Git rebase workflow](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Git-rebase-workflow)
@@ -29,7 +29,7 @@ Disponible jusqu'au 17.07.2022!
 
 # Google tests
 
-Nous avons réalisé des tests unitaire tant pour le buffer circulaire que pour le undo-redo. Cependant nous nous sommes heurté à des inclusions circulaire pour ce dernier. Le test n'est donc pas 100% fonctionnel.
+Nous avons réalisé des tests unitaires tant pour le buffer circulaire que pour le undo-redo. Cependant nous nous sommes heurtés à des inclusions circulaire pour ce dernier. Les tests concernant le undo/redo ne sont donc pas 100% fonctionnels.
 
 ```cpp
 #include <gtest/gtest.h>
@@ -55,7 +55,7 @@ Cf. chapitre 6.4.1 p19 et 6.6.1 p23 du rapport.
 [Wiki](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/home)
 
 # Qualité générale du code
-Nous avons respecter les conventions du Cpp autant que faire ce peu afin d'obtenir le code le plus propre et lisible possible. De plus nous avons structuré le code de manière à pouvoir s'y retrouver le plus simplement possible.
+Nous avons respecté les conventions CPP apprises durant la première année, afin d'obtenir le code le plus propre et lisible possible. De plus, nous avons structuré le code de manière à pouvoir s'y retrouver le plus simplement possible.
 
 # Rapport
-Vous pouvez accéder directement au [Rapport PDF](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/uploads/347e609b1f6cff4d79383e10c589676f/P2-SP_Rapport_ArcStreamLabs.pdf) en cliquant sur le lien afin de pouvoir aller consulter les informations supplémentaire.
+Vous pouvez accéder directement au [Rapport PDF](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/uploads/347e609b1f6cff4d79383e10c589676f/P2-SP_Rapport_ArcStreamLabs.pdf) en cliquant sur le lien afin de pouvoir aller consulter les informations supplémentaires.
