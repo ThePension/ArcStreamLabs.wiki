@@ -11,13 +11,9 @@ Cf. chapitre 6.2.2 p.17 du rapport.
 
 # CMake
 
-[CMakeList.txt](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/CMake)
+[CMakeList général](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/CMakeList-general)
 
-[OpenCVConfig-version.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVConfig-version)
-
-[OpenCVConfig.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVConfig)
-
-[OpenCVModules.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVModules)
+[CMakeList librairie](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/CMakeList-librairie)
 
 Cf. chapitre 6.2.1 p.17 du rapport.
 
