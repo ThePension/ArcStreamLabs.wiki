@@ -1,4 +1,4 @@
-CI/CD
+# CI/CD
 
 Cf. p.17 paragraphe 6.2.2 du rapport.
 
@@ -12,9 +12,9 @@ Cf. p.10 et p.14 du rapport.
 
 # Doxygen
 
-[Doxygen](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/tree/Rendu_Final/Doxygen/html)
+[Doxygen](https://www.swisstransfer.com/d/eeadb6aa-e9f5-430f-b170-9858b008cc37)
 
-Compléments dans la p.10 du rapport.
+Disponible jusqu'au 17.07.2022!
 
 # Google tests
 
