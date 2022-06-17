@@ -1,3 +1,5 @@
+Ci-dessous vous trouverez la CMakeList du projet
+
 ``` cmake
 cmake_minimum_required(VERSION 3.5)
 
@@ -131,4 +133,39 @@ add_custom_target(BuildDoc ALL
   COMMENT "Generating Doxygen documentation"
   VERBATIM
 )
+```
+
+Ci-dessous vous trouverez la CMakeList du buffer circulaire 
+
+``` cmake
+###############################################################################
+##########          MINIMUM REQUIREMENTS (some need to be BEFORE project command)
+###############################################################################
+find_package(OpenCV REQUIRED)
+
+include_directories( ${OpenCV_INCLUDE_DIRS} )
+###############################################################################
+##########          REQUIREMENTS + GLOBAL DEFINITION
+###############################################################################
+set(TARGET_NAME LibCircularBuffer)
+
+set(${TARGET_NAME}_SOURCES 
+libcircularbuffer_1.h
+libcircularbuffer_1.cpp
+)
+set(${TARGET_NAME}_TESTS
+${CMAKE_CURRENT_SOURCE_DIR}/libcircularbuffer_1_tests.cpp
+
+PARENT_SCOPE # must be reused from main testing program
+)
+
+###############################################################################
+##########          PLATFORM SPECIFIC GLOBAL SETTINGS
+###############################################################################
+
+###############################################################################
+##########          INTERNAL PROJECTS (OUR OWN)
+###############################################################################
+add_library(${TARGET_NAME} ${${TARGET_NAME}_SOURCES})
+target_include_directories(${TARGET_NAME} PUBLIC ..)
 ```
