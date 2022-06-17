@@ -1,14 +1,25 @@
+Sur cette page sont référencé les différents objectifs du cour de génie logiciel.
+
+# Git rebase workflow
+[Git rebase workflow](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Git-rebase-workflow)
+
+Cf. chapitre 6.1.1 p15 du rapport
+
 # CI/CD
 
-Cf. p.17 paragraphe 6.2.2 du rapport.
+Cf. chapitre 6.2.2 p.17 du rapport.
 
 # CMake
 
-[CMakeList.txt général](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/CMakeLists.txt)
+[CMakeList.txt](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/CMake)
 
-[CMakeList.txt lib tools](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/tools/CMakeLists.txt)
+[OpenCVConfig-version.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVConfig-version)
 
-Cf. p.10 et p.14 du rapport.
+[OpenCVConfig.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVConfig)
+
+[OpenCVModules.cmake](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/OpenCVModules)
+
+Cf. chapitre 6.2.1 p.17 du rapport.
 
 # Doxygen
 
@@ -18,18 +29,33 @@ Disponible jusqu'au 17.07.2022!
 
 # Google tests
 
-Des tests unitaires sont effectués pour s'assurer du fonctionnement global du projet en faisant une suite d'action correspondant à une utilisation normale de l'application.
+Nous avons réalisé des tests unitaire tant pour le buffer circulaire que pour le undo-redo. Cependant nous nous sommes heurté à des inclusions circulaire pour ce dernier. Le test n'est donc pas 100% fonctionnel.
 
-Les tests sont faits à l'aide des googles tests et sont testés dans la pipeline du CI/CD.
+```cpp
+#include <gtest/gtest.h>
 
-[Pour voir les Googles tests](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/tools/tools_test.cpp)
+int main(int argc, char **argv)
+{
+    testing::InitGoogleTest(&argc, argv);
+    return RUN_ALL_TESTS();
+}
+```
 
-Cf. p.11 du rapport.
+[Test libraire buffer circulaire](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/tools/tools_test.cpp)
 
-# [Issues](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/boards/543)
+[Test undo-redo](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Test-undo-redo)
 
-# [Milestones](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/milestones)
+Cf. chapitre 6.4.1 p19 et 6.6.1 p23 du rapport.
+
+# GitLab
+[Issues](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/issues?sort=created_date&state=all)
+
+[Milestones](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/milestones?sort=due_date_desc&state=all)
+
+[Wiki](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/home)
+
+# Qualité générale du code
+Nous avons respecter les conventions du Cpp autant que faire ce peu afin d'obtenir le code le plus propre et lisible possible. De plus nous avons structuré le code de manière à pouvoir s'y retrouver le plus simplement possible.
 
 # Rapport
-
-Le rapport est disponible sur le [home](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/wikis/Home) du wiki
+Vous pouvez accéder directement au [Rapport PDF](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/uploads/347e609b1f6cff4d79383e10c589676f/P2-SP_Rapport_ArcStreamLabs.pdf) en cliquant sur le lien afin de pouvoir aller consulter les informations supplémentaire.
