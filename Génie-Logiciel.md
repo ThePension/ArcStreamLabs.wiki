@@ -3,7 +3,7 @@ Sur cette page sont référencés les différents objectifs du cours de génie l
 # Git rebase workflow
 [Git rebase workflow](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Git-rebase-workflow)
 
-Cf. chapitre 6.1.1 p15 du rapport
+Cf. chapitre 6.1.1 p.15 du rapport
 
 # CI/CD
 
@@ -29,7 +29,7 @@ Disponible jusqu'au 17.07.2022!
 
 # Google tests
 
-Nous avons réalisé des tests unitaires tant pour le buffer circulaire que pour le undo-redo. Cependant nous nous sommes heurtés à des inclusions circulaire pour ce dernier. Les tests concernant le undo/redo ne sont donc pas 100% fonctionnels.
+Nous avons réalisé des tests unitaires tant pour le buffer circulaire que pour le undo-redo. Cependant, nous nous sommes heurtés à des inclusions circulaires pour ce dernier. Les tests concernant le undo/redo ne sont donc pas 100% fonctionnels, mais restent implémentés.
 
 ```cpp
 #include <gtest/gtest.h>
@@ -41,11 +41,11 @@ int main(int argc, char **argv)
 }
 ```
 
-[Test libraire buffer circulaire](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/tools/tools_test.cpp)
+[Tests librairie buffer circulaire](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/not-today/-/blob/Rendu_Final/Sources/tools/tools_test.cpp)
 
-[Test undo-redo](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Test-undo-redo)
+[Tests undo-redo](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/wikis/Test-undo-redo)
 
-Cf. chapitre 6.4.1 p19 et 6.6.1 p23 du rapport.
+Cf. chapitre 6.4.1 p.19 et 6.6.1 p23 du rapport.
 
 # GitLab
 [Issues](https://gitlab-etu.ing.he-arc.ch/isc/2021-22/niveau-2/2282-1-projet-p2-il-sp/g2/-/issues?sort=created_date&state=all)
